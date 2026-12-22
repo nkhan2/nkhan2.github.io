@@ -42,7 +42,58 @@
           </tr>
         </tbody></table>
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-				
+
+
+<tr onmouseout="c4rt_stop()" onmouseover="c4rt_start()">
+  <td style="padding:20px;width:25%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id='c4rt_image'><video  width="160" height="160" muted autoplay loop>
+      <source src="img/c4rt.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+      </video></div>
+      <img src='img/thumb-c4rt.png' width="160" height="160">
+    </div>
+    <script type="text/javascript">
+      function c4rt_start() {
+        document.getElementById('c4rt_image').style.opacity = "1";
+      }
+
+      function c4rt_stop() {
+        document.getElementById('c4rt_image').style.opacity = "0";
+      }
+      c4rt_stop()
+    </script>
+  </td>
+  <td style="padding:20px;width:75%;vertical-align:middle">
+    <papertitle>C4RT: Complete 4D Reconstruction and Tracking,No Surface Left Behind</papertitle>
+    <br>
+    <a href="https://ngoductuanlhp.github.io/">Tuan Duc Ngo</a>,    
+    <a href="https://ahanio.github.io/">Ahan Shabanov</a>,
+    <a href="https://adamharley.com/">Adam Harley</a>,
+    <a href="https://scholar.google.com/citations?user=XpOqG0cAAAAJ&hl=en">Jonathon Luiten</a>,        
+    <a href="https://phogzone.com/">Peter Hedman</a>,
+    <a href="https://youxie.github.io/">You Xie</a>,
+    <a href="https://scholar.google.com/citations?user=jGQeuBUAAAAJ&hl=en">Tuotuo Li</a>,        
+    <a href="https://scholar.google.com/citations?user=CKCjNG4AAAAJ&hl=en">Lei Luo</a>,
+    <a href="https://people.csail.mit.edu/ganchuang/">Chuang Gan</a>,
+    <a href="https://kalo-ai.github.io/">Evangelos Kalogerakis</a>,
+    <a href="https://scholar.google.com/citations?user=GwGsvm0AAAAJ&hl=en">Bo Zhu</a>,
+    <strong>Numair Khan</strong>,
+    <br>
+    <em>arXiv</em>, 2026 &nbsp 
+    <br>
+    <a href="https://arxiv.org/abs/2612.29812">arXiv</a> /
+    <a href="https://c4rt-project.github.io">project page</a> /
+    <a href="">code (coming soon)</a> /
+    <a href="./data/c4rt2026.bib">bibtex</a>
+    <p></p>
+    <p>
+      We present a feed-forward generative model that recovers complete, pixel-aligned geometry and motion from a monocular video.
+    </p>
+  </td>
+</tr>
+
+
 <tr onmouseout="freerange_stop()" onmouseover="freerange_start()">
   <td style="padding:20px;width:25%;vertical-align:middle">
     <div class="one">
@@ -66,18 +117,18 @@
   <td style="padding:20px;width:75%;vertical-align:middle">
     <papertitle>Free-Range Gaussians: Non-Grid-Aligned Generative 3D Gaussian Reconstruction</papertitle>
     <br>
-    <a href="">Ahan Shabanov</a>,
-    <a href="">Peter Hedman</a>,
-    <a href="">Ethan Weber</a>,
-    <a href="">Zhengqin Li</a>,
-    <a href="">Denis Rozumny</a>,
-    <a href="">Gael Le Lan</a>,
-    <a href="">Naina Dhingra</a>,
-    <a href="">Lei Luo</a>,
-    <a href="">Andrea Vedaldi</a>,
-    <a href="">Christian Richardt</a>,
-    <a href="">Andrea Tagliasacchi</a>,
-    <a href="">Bo Zhu</a>,
+    <a href="https://ahanio.github.io/">Ahan Shabanov</a>,    
+    <a href="https://phogzone.com/">Peter Hedman</a>,
+    <a href="https://ethanweber.me/">Ethan Weber</a>,
+    <a href="https://sites.google.com/view/zhengqinli">Zhengqin Li</a>,
+    <a href="https://rozumden.github.io/">Denis Rozumny</a>,
+    <a href="https://scholar.google.com/citations?hl=fr&user=QrIyt6sAAAAJ&view_op=list_works&sortby=pubdate">Gael Le Lan</a>,
+    <a href="https://scholar.google.com/citations?user=QNwhaR8AAAAJ&hl=en">Naina Dhingra</a>,
+    <a href="https://scholar.google.com/citations?hl=en&user=CKCjNG4AAAAJ&view_op=list_works&sortby=pubdate">Lei Luo</a>,
+    <a href="https://www.robots.ox.ac.uk/~vedaldi/~">Andrea Vedaldi</a>,
+    <a href="https://richardt.name/">Christian Richardt</a>,
+    <a href="ttps://taiya.github.io/~">Andrea Tagliasacchi</a>,
+    <a href="https://scholar.google.com/citations?user=GwGsvm0AAAAJ&hl=en~">Bo Zhu</a>,
     <strong>Numair Khan</strong>,
     <br>
     <em>ECCV</em>, 2026 &nbsp 
